@@ -39,6 +39,21 @@ This repository only contains the code for the Slack integration
 > _Output_
 >
 
-## Sample screenshots
-### Inline usage guide
+***
 
+<details>
+
+<summary><b>Sample screenshots</b></summary>
+
+#### Command options
+<img width="50%" src="https://raw.githubusercontent.com/praveenprem/testbed-slack-bot/master/images/command-options.png">
+
+#### Inline usage guide output
+<img width="60%" src="https://raw.githubusercontent.com/praveenprem/testbed-slack-bot/master/images/usage.png">
+
+#### Language support output
+<img width="60%" src="https://raw.githubusercontent.com/praveenprem/testbed-slack-bot/master/images/language-support.png">
+
+#### Code execution sample output
+<img width="60%" src="https://raw.githubusercontent.com/praveenprem/testbed-slack-bot/master/images/code-execution.png">
+</details>
